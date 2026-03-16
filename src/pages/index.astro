@@ -1,0 +1,32 @@
+---
+import '../styles/global.css';
+---
+
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<title>LoL Skill Quiz</title>
+	</head>
+	<body>
+		<header>
+			<h1>¿Qué habilidad es esta?</h1>
+			<p>Demostrá qué tanto sabés de la Grieta del Invocador</p>
+		</header>
+
+		<main>
+			<div id="game-container">
+				<p>¿A qué campeón pertenece esta habilidad?</p>
+				<div class="skill-placeholder"></div>
+				
+				<input type="text" id="guest-input" placeholder="Nombre del campeón..." />
+				<button id="check-button">¡Adivinar!</button>
+			</div>
+		</main>
+
+		<footer>
+			<p>Proyecto de Diagnóstico - Hecho por tu nombre</p>
+		</footer>
+	</body>
+</html>

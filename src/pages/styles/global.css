@@ -1,0 +1,57 @@
+
+  :root {
+    --gold: #c8aa6e; /* El dorado clásico de LoL */
+    --blue: #0ac8b9; /* El azul Hextech */
+    --dark: #010a13; /* El negro de la interfaz */
+  }
+  body {
+    background-color: var(--dark);
+    color: white;
+    font-family: 'Spiegel', sans-serif; /* Si no la tenés, usará sans-serif */
+    margin: 0;
+    padding: 20px;
+  }
+
+  header {
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  #game-container {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--gold);
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+
+  input {
+    background: #1e2328;
+    border: 1px solid var(--gold);
+    color: white;
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: white;
+  }
